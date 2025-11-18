@@ -11,6 +11,7 @@ public class CalculatorMain {
         Subtract sub = new Subtract();
         Multiply mul = new Multiply();
         Divide div = new Divide();
+        Modulus mod=new Modulus();
 
         System.out.println("=== Simple Calculator ===");
         System.out.print("Enter first number: ");
@@ -24,6 +25,7 @@ public class CalculatorMain {
         System.out.println("2. Subtract");
         System.out.println("3. Multiply");
         System.out.println("4. Divide");
+        System.out.println("5. Modulus");
         System.out.print("Enter your choice: ");
 
         int choice = sc.nextInt();
@@ -48,6 +50,9 @@ public class CalculatorMain {
                     System.out.println("Error: " + e.getMessage());
                 }
                 break;
+            case 5:
+            	System.out.println("Result = " + mod.mod(n1, n2));
+            	break;
 
             default:
                 System.out.println("Invalid choice!");
