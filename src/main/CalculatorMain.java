@@ -2,6 +2,7 @@ package main;
 
 import java.util.Scanner;
 
+
 public class CalculatorMain {
     public static void main(String[] args) {
 
@@ -11,6 +12,7 @@ public class CalculatorMain {
         Subtract sub = new Subtract();
         Multiply mul = new Multiply();
         Divide div = new Divide();
+        Percentage per= new Percentage();
 
         System.out.println("=== Simple Calculator ===");
         System.out.print("Enter first number: ");
@@ -24,6 +26,7 @@ public class CalculatorMain {
         System.out.println("2. Subtract");
         System.out.println("3. Multiply");
         System.out.println("4. Divide");
+        System.out.println("6. Percentage");
         System.out.print("Enter your choice: ");
 
         int choice = sc.nextInt();
@@ -48,6 +51,9 @@ public class CalculatorMain {
                     System.out.println("Error: " + e.getMessage());
                 }
                 break;
+            case 6:
+            	System.out.println("Result = " + per.percentOf(n1, n2));
+            	break;
 
             default:
                 System.out.println("Invalid choice!");
