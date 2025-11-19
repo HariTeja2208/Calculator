@@ -11,9 +11,12 @@ public class CalculatorMain {
         Subtract sub = new Subtract();
         Multiply mul = new Multiply();
         Divide div = new Divide();
-        Modulus mod=new Modulus();
+        Modulus mod = new Modulus();
+        Percentage per = new Percentage();
+        SquareRoot sqrt = new SquareRoot();
 
         System.out.println("=== Simple Calculator ===");
+
         System.out.print("Enter first number: ");
         double n1 = sc.nextDouble();
 
@@ -26,11 +29,14 @@ public class CalculatorMain {
         System.out.println("3. Multiply");
         System.out.println("4. Divide");
         System.out.println("5. Modulus");
+        System.out.println("6. Percentage (n1 / n2 * 100)");
+        System.out.println("7. Square Root");
         System.out.print("Enter your choice: ");
 
         int choice = sc.nextInt();
 
         switch (choice) {
+
             case 1:
                 System.out.println("Result = " + add.add(n1, n2));
                 break;
@@ -50,9 +56,18 @@ public class CalculatorMain {
                     System.out.println("Error: " + e.getMessage());
                 }
                 break;
+
             case 5:
-            	System.out.println("Result = " + mod.mod(n1, n2));
-            	break;
+              
+                break;
+
+            case 6:
+             
+                break;
+
+            case 7:
+               
+                break;
 
             default:
                 System.out.println("Invalid choice!");
